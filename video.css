@@ -1,0 +1,181 @@
+
+a {
+color: white;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #000;
+  border-bottom: 1px solid #ffffff26;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo h2 {
+  font-size: 22px;
+  letter-spacing: 1px;
+  color: #ddd;
+ 
+}
+
+.logo p {
+  font-size: 10px;
+  color: #bbb;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  font-size: 18px;
+  color: #f2f2f2;
+}
+
+nav ul li a:hover {
+  color: #c61d1d;
+}
+
+
+
+
+
+
+
+.video-header {
+  padding: 70px 60px 30px;
+  background: #050505;
+}
+
+.video-header h1 {
+  font-size: 56px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.video-header p {
+  font-size: 18px;
+  color: #ddd;
+  max-width: 700px;
+  line-height: 1.7;
+}
+
+.video-section {
+  background: #050505;
+  padding: 20px 60px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.video-block {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #111;
+  border-radius: 18px;
+  padding: 16px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.video-block:hover {
+  transform: translateY(-3px);
+  background: #151515;
+}
+
+.video-block img {
+  width: 280px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+
+.video-text h2 {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.video-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ccc;
+  max-width: 700px;
+}
+
+
+
+
+
+
+
+.footer{
+  background:#040404;
+  padding:50px 60px;
+  display:flex;
+  gap:40px;
+  justify-content:space-between;
+}
+
+.footer-box{
+  width:30%;
+}
+
+.footer-box h3{
+  margin-bottom:15px;
+  font-size:22px;
+  color:#ddd;
+}
+
+.footer-box p,
+.footer-box li{
+  color:#ddd;
+  line-height:1.7;
+  font-size:15px;
+}
+
+.footer-box ul{
+  list-style:none;
+  padding:0;
+}
+
+.footer-box ul li{
+  margin-bottom:8px;
+}
+
+.footer input{
+  width:100%;
+  padding:12px;
+  margin:15px 0 10px;
+  border:none;
+  border-radius:6px;
+}
+
+.footer button{
+  width:100%;
+  padding:12px;
+  background:#c61d1d;
+  color:#fff;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+}
+
+.copyright{
+  text-align:center;
+  padding:15px;
+  background:#000;
+  color:#aaa;
+  font-size:13px;
+}

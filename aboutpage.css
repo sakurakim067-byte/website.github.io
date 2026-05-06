@@ -1,0 +1,250 @@
+
+body{
+  background-color: #000;
+}
+
+a {
+color: white;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #000;
+  border-bottom: 1px solid #ffffff26;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo h2 {
+  font-size: 22px;
+  letter-spacing: 1px;
+  color: #ddd;
+ 
+}
+
+.logo p {
+  font-size: 10px;
+  color: #bbb;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  font-size: 18px;
+  color: #f2f2f2;
+}
+
+nav ul li a:hover {
+  color: #c61d1d;
+}
+
+
+
+
+
+
+
+.About {
+  min-height: 55vh;
+  background: #000;
+   background-image: url("i.jpg");
+ 
+background-position: center;
+  background-size: cover;
+  height: 500px; 
+  display: flex;
+  align-items: center;
+  padding: 70px 60px;
+}
+
+.about-text {
+  max-width: 780px;
+}
+
+.about-text h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.about-text h1 span {
+  color: #fff;
+}
+
+.about-text h1 .red {
+  color: #b11414;
+}
+
+.small-line {
+  width: 60px;
+  height: 3px;
+  background: #b11414;
+  margin: 18px 0 24px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #e5e5e5;
+  max-width: 700px;
+}
+
+.about-section {
+  background: #050505;
+  padding: 20px 60px 80px;
+}
+
+.about-content {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-image,
+.about-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.about-info h2 {
+  font-size: 34px;
+  margin-bottom: 18px;
+  color: #fff;
+}
+
+.about-info p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #ddd;
+  margin-bottom: 16px;
+}
+
+.about-info .btn {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.active {
+  color: #d11a1a;
+}
+
+.milestones-section {
+  background: #050505;
+  padding: 40px 60px 70px;
+}
+
+.milestones-section h2 {
+  font-size: 34px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.milestone-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 900px;
+}
+
+.milestone-info {
+  border-left: 3px solid #8a0f0f;
+  padding-left: 16px;
+}
+
+.year {
+  display: block;
+  color: #b11414;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.milestone-info p {
+  color: #ddd;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+
+
+
+    
+
+.footer{
+  background:#040404;
+  padding:50px 60px;
+  display:flex;
+  gap:40px;
+  justify-content:space-between;
+}
+
+.footer-box{
+  width:30%;
+}
+
+.footer-box h3{
+  margin-bottom:15px;
+  font-size:22px;
+  color:#ddd;
+}
+
+.footer-box p,
+.footer-box li{
+  color:#ddd;
+  line-height:1.7;
+  font-size:15px;
+}
+
+.footer-box ul{
+  list-style:none;
+  padding:0;
+}
+
+.footer-box ul li{
+  margin-bottom:8px;
+}
+
+.footer input{
+  width:100%;
+  padding:12px;
+  margin:15px 0 10px;
+  border:none;
+  border-radius:6px;
+}
+
+.footer button{
+  width:100%;
+  padding:12px;
+  background:#c61d1d;
+  color:#fff;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+}
+
+.copyright{
+  text-align:center;
+  padding:15px;
+  background:#000;
+  color:#aaa;
+  font-size:13px;
+}
